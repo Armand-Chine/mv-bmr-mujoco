@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="900" height="310" role="img" aria-labelledby="title desc">
+<title id="title">Early interception prediction</title>
+<desc id="desc">Mean planar error in centimeters. Lower is better. Shuttle only 226.99 / Racket only 147.39 / Shuttle + racket 31.61</desc>
+<rect width="900" height="310" rx="14" fill="#f4f7fb"/>
+<g font-family="Arial, sans-serif" fill="#172e46">
+<text x="30" y="40" font-weight="bold" font-size="24">Early interception prediction</text>
+<text x="30" y="68" font-size="17" fill="#445970">Mean planar error (cm) · lower is better</text>
+<text x="30" y="115" font-size="18">Shuttle only</text>
+<rect x="215" y="95" width="499.39" height="28" fill="#58738e"/>
+<text x="728.39" y="115" font-size="18" font-weight="bold">226.99</text>
+<text x="30" y="165" font-size="18">Racket only</text>
+<rect x="215" y="145" width="324.25" height="28" fill="#58738e"/>
+<text x="553.25" y="165" font-size="18" font-weight="bold">147.39</text>
+<text x="30" y="215" font-size="18">Shuttle + racket</text>
+<rect x="215" y="195" width="69.55" height="28" fill="#08786c"/>
+<text x="298.55" y="215" font-size="18" font-weight="bold">31.61</text>
+<path d="M215 85V233" stroke="#71869a"/>
+<path d="M30 253H870" stroke="#c7d3de"/>
+<text x="30" y="285" font-size="16" fill="#445970">1,000 held-out synthetic flights · 3 seeds · no augmentation</text>
+</g></svg>
